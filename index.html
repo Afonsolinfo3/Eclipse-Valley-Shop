@@ -1,37 +1,45 @@
 <!DOCTYPE html>
-<html lang="pt-br">
+<html lang="pt-BR">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Eclipse Valley • Loja Oficial</title>
-<meta name="description" content="Loja oficial da Eclipse Valley Roleplay: VIPs, coins, veículos e mansões exclusivas. Pagamento via PIX.">
-<meta name="theme-color" content="#07070a">
+<meta name="description" content="Loja oficial da Eclipse Valley Roleplay: VIPs, coins, veículos e mansões exclusivas. Pagamento via PIX e entrega semi-automática.">
+<meta name="theme-color" content="#0b0b0e">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://eclipse-valley-shop.vercel.app/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="Eclipse Valley">
 <meta property="og:title" content="Eclipse Valley • Loja Oficial">
-<meta property="og:description" content="VIPs, coins, veículos e mansões exclusivas. Pagamento via PIX.">
-<meta property="og:image" content="img/logo-wordmark.png">
+<meta property="og:description" content="Loja oficial da Eclipse Valley Roleplay: VIPs, coins, veículos e mansões exclusivas. Pagamento via PIX e entrega semi-automática.">
+<meta property="og:url" content="https://eclipse-valley-shop.vercel.app/">
+<meta property="og:image" content="https://eclipse-valley-shop.vercel.app/img/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/png" href="img/favicon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Oxanium:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+<link rel="preload" href="assets/fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/oxanium-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/store.css">
 </head>
-<body>
+<body data-page="home">
 
 <div id="app-header"></div>
 
-<main>
+<main id="main">
 
   <!-- HERO -->
   <section class="hero" id="inicio">
-    <img src="img/logo-moon.png" alt="" class="hero-logo">
+    <img src="img/logo.png" alt="" class="hero-logo">
     <div class="container">
       <div class="hero-grid">
         <div>
           <span class="eyebrow"><span class="dot"></span> Loja oficial • Pagamento via PIX</span>
-          <h1>Domine a cidade com a <span class="gold-text">Eclipse Valley</span></h1>
+          <h1>Domine a cidade com a <span class="gold">Eclipse Valley</span></h1>
           <p class="lead">VIPs, coins, veículos blindados e mansões exclusivas para elevar sua experiência no roleplay. Escolha, pague no PIX e receba dentro da cidade.</p>
           <div class="hero-ctas">
-            <a href="?cat=vips#loja" class="btn btn-gold">👑 Ver VIPs</a>
+            <a href="?cat=vips#loja" class="btn btn-gold">Ver VIPs</a>
             <a href="#loja" class="btn btn-ghost">Explorar a loja</a>
           </div>
           <div class="hero-stats">
@@ -80,7 +88,7 @@
     <div class="container">
       <div class="section-head">
         <span class="eyebrow">Simples e rápido</span>
-        <h2>Como <span class="gold-text">comprar</span></h2>
+        <h2>Como <span class="gold">comprar</span></h2>
         <p>Do clique até a entrega dentro da cidade em poucos passos.</p>
       </div>
       <div class="steps">
@@ -97,13 +105,14 @@
     <div class="container">
       <div class="section-head">
         <span class="eyebrow">Dúvidas</span>
-        <h2>Perguntas <span class="gold-text">frequentes</span></h2>
+        <h2>Perguntas <span class="gold">frequentes</span></h2>
       </div>
       <div class="faq">
         <details><summary>Quanto tempo demora para receber?</summary><p>A entrega é semi-automática: assim que o pagamento é confirmado, a equipe recebe o pedido e libera o produto na sua conta. Se demorar, chame o suporte no Discord.</p></details>
         <details><summary>Quais formas de pagamento são aceitas?</summary><p>O pagamento é feito pelo link seguro do PagSeguro, com PIX.</p></details>
         <details><summary>Errei meu ID ou Discord, e agora?</summary><p>Confira sempre seus dados antes de pagar. Caso o ID do game ou Discord estejam errados, o produto pode ser entregue para outra pessoa e não haverá reembolso. Você pode editar seus dados a qualquer momento em “Entrar / Meus dados”.</p></details>
         <details><summary>Os itens duram para sempre?</summary><p>Veículos, imóveis e garagem ficam disponíveis até o wipe da cidade, conforme indicado na página de cada produto.</p></details>
+        <details><summary>Posso pedir reembolso?</summary><p>Por se tratar de produto digital entregue dentro do servidor, as regras de reembolso estão na nossa <a href="reembolso.html">Política de reembolso</a>.</p></details>
         <details><summary>Como falo com o suporte?</summary><p>Entre no nosso servidor de suporte no Discord pelo link no rodapé da página.</p></details>
       </div>
     </div>
@@ -112,11 +121,12 @@
   <!-- CTA -->
   <div class="container">
     <div class="cta-banner">
+      <img src="img/logo.png" alt="">
       <div>
         <h3>Ainda não está na cidade?</h3>
         <p>Entre no Discord da Eclipse Valley e acompanhe as novidades.</p>
       </div>
-      <a href="https://discord.gg/92c9KYz3wU" target="_blank" rel="noopener" class="btn btn-gold">Entrar no Discord</a>
+      <a href="https://discord.gg/92c9KYz3wU" target="_blank" rel="noopener" class="btn">Entrar no Discord</a>
     </div>
   </div>
 

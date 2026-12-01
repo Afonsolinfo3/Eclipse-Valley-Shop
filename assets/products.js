@@ -6,10 +6,10 @@
    ========================================================= */
 
 window.EV_CATEGORIES = [
-  { id: 'vips',    label: 'VIPs',     icon: '👑' },
-  { id: 'extras',  label: 'Extras',   icon: '⚡' },
-  { id: 'mansoes', label: 'Imóveis',  icon: '🏰' },
-  { id: 'carros',  label: 'Veículos', icon: '🏎️' }
+  { id: 'vips',    label: 'VIPs',     icon: 'crown' },
+  { id: 'extras',  label: 'Extras',   icon: 'bolt' },
+  { id: 'mansoes', label: 'Imóveis',  icon: 'home' },
+  { id: 'carros',  label: 'Veículos', icon: 'car' }
 ];
 
 window.EV_PRODUCTS = [
