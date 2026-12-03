@@ -260,7 +260,7 @@
       <label class="check"><input type="checkbox" id="coData"><span>Confirmo que meu ID do game e Discord estão corretos.</span></label>
       <label class="check"><input type="checkbox" id="coTerms"><span>Li e aceito os <a href="termos.html" target="_blank">Termos de uso</a> e a <a href="reembolso.html" target="_blank">Política de reembolso</a>.</span></label>
       <button class="btn btn-gold btn-block" data-confirm="${p.id}" style="margin-top:6px">${ICON.lock} Ir para o pagamento</button>
-      <p class="secure-note">${ICON.shield} Pagamento processado pelo PagSeguro</p>`;
+      <p class="secure-note">${ICON.shield} ${p.link ? 'Pagamento processado pelo PagSeguro' : 'Pagamento via PIX pelo ticket no Discord'}</p>`;
     openModal('checkoutModal');
   }
 
@@ -268,7 +268,8 @@
     const p = byId(id); const u = getUser();
     if (!$('#coData').checked) return toast('Confirme que seus dados estão corretos.', 'err');
     if (!$('#coTerms').checked) return toast('Aceite os termos para continuar.', 'err');
-    window.open(p.link, '_blank', 'noopener');
+    window.open(p.link || L.suporte, '_blank', 'noopener');
+    if (!p.link) toast('Abra um ticket no Discord para receber a chave PIX deste produto.');
     fetch(L.webhook, {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
