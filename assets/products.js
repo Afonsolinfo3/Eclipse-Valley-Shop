@@ -22,28 +22,60 @@ window.EV_PRODUCTS = [
     features: ['Entrada antecipada na cidade', 'Vantagem econômica inicial', 'Cargo especial no Discord', 'Recompensas VIP', 'Menos concorrência', 'Experiência premium']
   },
   {
+    id: 'vip-lua', page: 'vip-lua.html', category: 'vips', badge: 'VIP', tier: 'lua', tag: 'Entrada',
+    name: 'VIP Lua', price: '9,90', link: '',
+    img: 'img/vip-lua.webp', fit: 'contain',
+    short: 'O VIP de entrada para começar com vantagem.',
+    desc: 'O jeito mais barato de ter VIP na Eclipse Valley: salário extra e as facilidades do dia a dia por 30 dias.',
+    features: ['30 dias de VIP', 'Salário VIP de $3.000 a cada 40 min online', 'Sem taxa para retirar veículo da garagem', 'Transferir veículo para outro jogador', '/roupas em qualquer lugar', 'Rota de caminhoneiro a cada 6h (normal: 24h)']
+  },
+  {
     id: 'vip-bronze', page: 'vip-bronze.html', category: 'vips', badge: 'VIP', tier: 'bronze',
     name: 'VIP Bronze', price: '19,90', link: 'https://pag.ae/81MyTzFcM',
     img: 'img/vip-bronze.webp', fit: 'contain',
     short: 'VIP básico para iniciar sua jornada premium.',
     desc: 'VIP básico para iniciar sua jornada premium dentro da Eclipse Valley.',
-    features: ['Dinheiro inicial exclusivo', 'Veículo VIP inicial', 'Cargo Bronze no Discord', 'Benefícios premium básicos']
+    features: ['30 dias de VIP', 'Salário VIP de $5.500 a cada 40 min online', 'Sem taxa para retirar veículo da garagem', 'Transferir veículo para outro jogador', '/roupas em qualquer lugar', 'Rota de caminhoneiro a cada 6h (normal: 24h)']
   },
   {
-    id: 'vip-gold', page: 'vip-gold.html', category: 'vips', badge: 'VIP', tier: 'gold',
-    name: 'VIP Gold', price: '49,90', link: 'https://pag.ae/81My_FyS6',
-    img: 'img/vip-gold.webp', fit: 'contain',
+    id: 'vip-prata', page: 'vip-prata.html', category: 'vips', badge: 'VIP', tier: 'prata',
+    name: 'VIP Prata', price: '34,90', link: '',
+    img: 'img/vip-prata.webp', fit: 'contain',
+    short: 'Mais salário, mais vaga e placa personalizada.',
+    desc: 'Tudo do Bronze com salário maior, uma vaga extra na garagem e placa personalizada.',
+    features: ['30 dias de VIP', 'Salário VIP de $7.500 a cada 40 min online', 'Tudo do VIP Bronze', '+1 vaga na garagem', '+1 placa personalizada']
+  },
+  {
+    id: 'vip-gold', page: 'vip-gold.html', category: 'vips', badge: 'VIP', tier: 'gold', tag: 'Mais vendido',
+    name: 'VIP Ouro', price: '49,90', link: 'https://pag.ae/81My_FyS6',
+    img: 'img/vip-ouro.webp', fit: 'contain',
     short: 'Benefícios premium e recompensas exclusivas.',
     desc: 'Benefícios premium e recompensas exclusivas para elevar sua experiência dentro da Eclipse Valley.',
-    features: ['Salário VIP aumentado', 'Veículo exclusivo VIP', 'Cargo Gold no Discord', 'Recompensas premium especiais']
+    features: ['30 dias de VIP', 'Salário VIP de $9.500 a cada 40 min online', 'Tudo do VIP Prata', '+2 vagas na garagem', '+2 placas personalizadas', '1 chip, 1 mochila de couro e 50 gemas']
   },
   {
-    id: 'vip-platinum', page: 'vip-prata.html', category: 'vips', badge: 'VIP', tier: 'platinum', tag: 'Mais completo',
-    name: 'VIP Platinum', price: '99,90', link: 'https://pag.ae/81Mz1G_G6',
-    img: 'img/vip-platinum.webp', fit: 'contain',
-    short: 'O VIP mais completo da Eclipse Valley.',
-    desc: 'O VIP mais completo da Eclipse Valley com acesso aos melhores benefícios da cidade.',
-    features: ['Todos os benefícios VIP liberados', 'Veículos exclusivos Platinum', 'Cargo Platinum no Discord', 'Recompensas únicas e premium']
+    id: 'vip-piloto', page: 'vip-piloto.html', category: 'vips', badge: 'VIP', tier: 'piloto',
+    name: 'VIP Piloto', price: '69,90', link: '',
+    img: 'img/vip-piloto.webp', fit: 'contain',
+    short: 'Para quem vive acelerando: VIP + carro VIP.',
+    desc: 'VIP nível Prata com gemas para escolher um carro VIP na loja da cidade, mais vagas, placas, kits de reparo e nitro.',
+    features: ['30 dias de VIP (nível Prata)', 'Salário VIP de $7.500 a cada 40 min online', '250 gemas para escolher 1 carro VIP na /loja', '+2 vagas na garagem', '+2 placas personalizadas', '5 kits de reparo e 3 nitros']
+  },
+  {
+    id: 'vip-empresario', page: 'vip-empresario.html', category: 'vips', badge: 'VIP', tier: 'empresario',
+    name: 'VIP Empresário', price: '79,90', link: '',
+    img: 'img/vip-empresario.webp', fit: 'contain',
+    short: 'Para quem quer crescer nos negócios da cidade.',
+    desc: 'VIP nível Ouro com personagem extra, troca de nome e espaço na garagem para quem leva o RP a sério.',
+    features: ['30 dias de VIP (nível Ouro)', 'Salário VIP de $9.500 a cada 40 min online', '+1 personagem na conta', '1 troca de nome', '+2 vagas na garagem e +2 placas', '1 chip e 1 mochila de couro']
+  },
+  {
+    id: 'vip-eclipse', page: 'vip-eclipse.html', category: 'vips', badge: 'VIP', tier: 'eclipse', tag: 'Mais completo',
+    name: 'VIP Eclipse', price: '99,90', link: 'https://pag.ae/81Mz1G_G6',
+    img: 'img/vip-eclipse.webp', fit: 'contain',
+    short: 'O VIP mais alto da Eclipse Valley.',
+    desc: 'O VIP mais completo da Eclipse Valley, com o maior salário da cidade e acesso aos melhores benefícios.',
+    features: ['30 dias de VIP', 'Maior salário VIP: $15.000 a cada 40 min online', 'Tudo do VIP Ouro', '250 gemas para escolher 1 carro VIP na /loja + 100 gemas de bônus', '+3 vagas na garagem e +3 placas', '1 chip e 1 mochila de couro']
   },
   {
     id: 'org', page: 'org.html', category: 'extras', badge: 'ORG',
